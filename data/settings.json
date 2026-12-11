@@ -1,0 +1,15 @@
+{
+  "build": "c95v-42b588",
+  "stack": [
+    "typescript",
+    "lua",
+    "csharp"
+  ],
+  "flags": {
+    "core": false,
+    "utils": false,
+    "misc": true
+  },
+  "revision": 689,
+  "rev": "dhpj-56aa"
+}
