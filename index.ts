@@ -1,0 +1,12 @@
+// gta-5-online-loader topic registry
+type Topic = "core" | "utils" | "misc";
+export const TOPICS: readonly Topic[] = ["core", "utils", "misc"];
+
+type Flags = Record<string, boolean>;
+
+export const BUILD = "c95v-42b588" as const;
+
+export function active(flags: Flags): Topic[] {
+  return TOPICS.filter((topic) => flags[topic]);
+}
+// 9ckp-cb17

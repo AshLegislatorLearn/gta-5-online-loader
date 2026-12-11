@@ -1,0 +1,8 @@
+# c95v-42b588
+.DS_Store
+obj/
+Thumbs.db
+node_modules/
+*.tsbuildinfo
+*.log
+# jtkx-466a
