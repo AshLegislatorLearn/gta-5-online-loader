@@ -1,0 +1,17 @@
+[project]
+name = "gta-5-online-loader"
+version = "0.3.0"
+description = "Sample preset printer for GTA 5 Online"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.scripts]
+gta-5-online-loader = "gta_5_online_loader.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+# nd4t-9be0
